@@ -1480,5 +1480,83 @@
     "image": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?w=720&q=80&auto=format&fit=crop",
     "full": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?w=1080&q=90&auto=format&fit=crop",
     "date": "2026-11-29"
+  },
+  {
+    "id": "cars-3",
+    "slug": "race-car-wallpaper-4k",
+    "title": "Race Car Wallpaper 4K for Android",
+    "category": "cars",
+    "description": "Speed and power — a free HD race car wallpaper for your Android phone.",
+    "tags": "race car wallpaper, car wallpaper 4k, racing wallpaper, sports car wallpaper android",
+    "resolution": "1080x1920",
+    "unsplash_id": "1552519507-da3b142c6e3d",
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "cars-4",
+    "slug": "luxury-car-wallpaper-phone",
+    "title": "Luxury Car Wallpaper for Phone",
+    "category": "cars",
+    "description": "A luxury car in stunning detail — a free HD wallpaper for your phone home screen.",
+    "tags": "luxury car wallpaper, car wallpaper for phone, premium car wallpaper, car wallpaper hd",
+    "resolution": "1080x1920",
+    "unsplash_id": "1502877338535-766e1452684a",
+    "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "cars-5",
+    "slug": "car-wallpaper-hd-android",
+    "title": "Car Wallpaper HD for Android",
+    "category": "cars",
+    "description": "A beautiful car wallpaper in HD — free to download for Android and iPhone.",
+    "tags": "car wallpaper hd, car wallpaper android, car wallpaper free, sports car wallpaper",
+    "resolution": "1080x1920",
+    "unsplash_id": "1555215695-3004980ad54e",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "technology-3",
+    "slug": "circuit-wallpaper-phone",
+    "title": "Circuit Board Wallpaper for Phone",
+    "category": "technology",
+    "description": "A glowing circuit board close-up — a free HD technology wallpaper for your phone.",
+    "tags": "circuit wallpaper, technology wallpaper for phone, circuit board wallpaper, tech wallpaper hd",
+    "resolution": "1080x1920",
+    "unsplash_id": "1498049794561-7780e7231661",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "technology-4",
+    "slug": "digital-technology-wallpaper",
+    "title": "Digital Technology Wallpaper Free HD",
+    "category": "technology",
+    "description": "Digital tech vibes in HD — a free technology wallpaper for iPhone and Android.",
+    "tags": "digital wallpaper, technology wallpaper free, tech wallpaper hd, digital tech wallpaper",
+    "resolution": "1080x1920",
+    "unsplash_id": "1484557052118-f32bd25b45b5",
+    "image": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "nature-3",
+    "slug": "green-nature-wallpaper-phone",
+    "title": "Green Nature Wallpaper for Phone",
+    "category": "nature",
+    "description": "Fresh green nature — a calming free wallpaper for your phone in 1080x1920.",
+    "tags": "green nature wallpaper, nature wallpaper for phone, fresh nature wallpaper, nature wallpaper hd",
+    "resolution": "1080x1920",
+    "unsplash_id": "1518495973542-4542c06a5843",
+    "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=720&q=80&auto=format&fit=crop",
+    "full": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1080&q=90&auto=format&fit=crop",
+    "date": "2026-11-30"
   }
 ]
